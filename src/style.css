@@ -1,0 +1,103 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Bagel Fat One', 'Fredoka', system-ui, sans-serif;
+  --font-sans: 'Fredoka', ui-rounded, system-ui, sans-serif;
+
+  --color-ink: #2b2140;
+  --color-cream: #fff8ef;
+  --color-pink: #ffb8d9;
+  --color-pink-deep: #ff7eb6;
+  --color-peach: #ffd3b0;
+  --color-butter: #fff1a8;
+  --color-mint: #b5f0d3;
+  --color-mint-deep: #5fd6a4;
+  --color-sky: #b8e0ff;
+  --color-lilac: #d9c8ff;
+  --color-lilac-deep: #a68bff;
+  --color-coral: #ff8a80;
+
+  --animate-wobble: wobble 2.4s ease-in-out infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-shake: shake 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+  --animate-pop: pop 0.5s cubic-bezier(0.18, 1.6, 0.4, 1) both;
+  --animate-throb: throb 0.6s ease-in-out infinite;
+
+  @keyframes wobble {
+    0%, 100% { transform: rotate(-3deg) translateY(0); }
+    50% { transform: rotate(3deg) translateY(-4px); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-18px) rotate(10deg); }
+  }
+  @keyframes shake {
+    10%, 90% { transform: translate3d(-2px, 1px, 0) rotate(-1deg); }
+    20%, 80% { transform: translate3d(4px, -2px, 0) rotate(1deg); }
+    30%, 50%, 70% { transform: translate3d(-8px, 2px, 0) rotate(-2deg); }
+    40%, 60% { transform: translate3d(8px, -1px, 0) rotate(2deg); }
+  }
+  @keyframes pop {
+    0% { transform: scale(0.3) rotate(-12deg); opacity: 0; }
+    100% { transform: scale(1) rotate(0); opacity: 1; }
+  }
+  @keyframes throb {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+  }
+}
+
+/* Chunky "sticker" look: thick ink outline + hard offset shadow. */
+@utility sticker {
+  border: 3px solid var(--color-ink);
+  box-shadow: 5px 5px 0 var(--color-ink);
+}
+@utility sticker-sm {
+  border: 2.5px solid var(--color-ink);
+  box-shadow: 3px 3px 0 var(--color-ink);
+}
+
+/* Pressable button that squishes into its shadow. */
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 3px solid var(--color-ink);
+  border-radius: 1.25rem;
+  box-shadow: 4px 4px 0 var(--color-ink);
+  font-weight: 700;
+  color: var(--color-ink);
+  transition: transform 80ms ease, box-shadow 80ms ease, filter 120ms ease;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  &:hover { filter: brightness(1.04) saturate(1.1); }
+  &:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--color-ink); }
+  &:disabled { opacity: 0.45; pointer-events: none; }
+}
+
+@layer base {
+  html, body, #app { min-height: 100%; }
+  body {
+    @apply font-sans text-ink antialiased;
+    background-color: var(--color-cream);
+    background-image:
+      radial-gradient(circle at 10% 10%, #ffd6e8 0, transparent 40%),
+      radial-gradient(circle at 90% 20%, #d9f2ff 0, transparent 40%),
+      radial-gradient(circle at 20% 90%, #e3fff0 0, transparent 45%),
+      radial-gradient(circle at 85% 85%, #ece2ff 0, transparent 45%),
+      radial-gradient(circle, #2b214012 1.5px, transparent 1.6px);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 22px 22px;
+    background-attachment: fixed;
+    overscroll-behavior: none;
+  }
+  button { cursor: pointer; }
+}
+
+.screen-enter-active, .screen-leave-active { transition: opacity 0.22s ease, transform 0.22s ease; }
+.screen-enter-from { opacity: 0; transform: translateY(16px) scale(0.98); }
+.screen-leave-to { opacity: 0; transform: translateY(-12px) scale(0.98); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
