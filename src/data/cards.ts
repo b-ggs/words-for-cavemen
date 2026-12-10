@@ -19,17 +19,16 @@ Cheese | Cheesecake
 Dog | Hot dog
 Cat | Catwalk
 Fish | Goldfish bowl
-Egg | Easter egg hunt
+Egg | Salted egg
 Tree | Family tree
 Rain | Rainbow
-Sun | Sunscreen
+Sun | Sunblock
 Star | Starfish
 Bear | Teddy bear
 Horse | Seahorse
 Cow | Cowboy boots
 Pig | Piggy bank
 Duck | Rubber duck
-Frog | Leapfrog
 Ball | Bowling ball
 Hat | Top hat
 Shoe | Horseshoe
@@ -47,7 +46,7 @@ Plane | Paper airplane
 Bike | Bike helmet
 Bus | School bus
 Road | Road trip
-Bridge | Drawbridge
+Bridge | Footbridge
 House | Haunted house
 Tent | Circus tent
 King | King-size bed
@@ -55,12 +54,12 @@ Queen | Drama queen
 Ghost | Ghost story
 Witch | Witch hat
 Ring | Onion ring
-Crown | Crown jewels
+Crown | Beauty pageant
 Sword | Swordfish
 Shield | Windshield
 Gold | Gold medal
 Coin | Coin toss
-Bread | Gingerbread man
+Bread | Garlic bread
 Milk | Milkshake
 Corn | Popcorn
 Nut | Coconut
@@ -75,14 +74,14 @@ Ice | Ice cream sandwich
 Tea | Tea party
 Cup | Cupcake
 Pan | Pancake
-Spoon | Spoonbill
+Spoon | Teaspoon
 Fork | Pitchfork
 Knife | Butter knife
-Plate | License plate
-Bowl | Super Bowl
+Plate | Plate number
+Bowl | Toilet bowl
 Box | Lunchbox
 Bag | Sleeping bag
-Lamp | Lava lamp
+Lamp | Street lamp
 Chair | Wheelchair
 Desk | Front desk
 Brush | Toothbrush
@@ -92,9 +91,9 @@ Bath | Bubble bath
 Sink | Kitchen sink
 Light | Lighthouse
 Wall | Great Wall of China
-Roof | Roof rack
+Roof | Roof deck
 Floor | Dance floor
-Stairs | Stairway to heaven
+Stairs | Spiral staircase
 Hand | Handshake
 Foot | Football
 Arm | Armchair
@@ -107,57 +106,54 @@ Mouth | Mouthwash
 Tooth | Tooth fairy
 Hair | Hair dryer
 Heart | Heartbreak
-Bone | Funny bone
+Bone | Broken bone
 Skin | Skinny jeans
 Back | Backpack
 Neck | Necklace
-Thumb | Thumb war
+Thumb | Thumbs up
 Knee | Kneepads
 Pen | Penguin
 Ink | Squid ink
 Paint | Paintball
 Glue | Glue stick
 Paper | Paperclip
-Tape | Duct tape
+Tape | Masking tape
 Map | Treasure map
 Flag | Flagpole
 Bell | Jingle bells
 Drum | Drumstick
 Horn | Unicorn
-Song | Swan song
+Song | Love song
 Dance | Breakdance
 Game | Board game
 Card | Birthday card
-Dice | Snake eyes
-Kite | Kitesurfing
+Dice | Roll the dice
+Kite | Kite string
 Toy | Toy Story
 Doll | Dollhouse
-Block | Writer's block
+Block | Building blocks
 Swing | Golf swing
 Slide | Slideshow
 Sand | Sandcastle
 Wave | Microwave
-Shell | Shell shock
+Shell | Turtle shell
 Rock | Rock and roll
-Stone | Stepping stone
+Stone | Kidney stone
 Cave | Caveman
 Hill | Ant hill
-Lake | Swan Lake
+Lake | Fishing rod
 Sea | Seasick
 Wind | Windmill
 Storm | Brainstorm
-Cloud | Cloud nine
+Cloud | Rain cloud
 Thunder | Thunderstorm
 Sky | Skyscraper
 Earth | Earthquake
-Mud | Mud bath
 Grass | Grasshopper
-Leaf | New leaf
-Rose | Rose-colored glasses
+Rose | Rose gold
 Seed | Sunflower seed
 Root | Root beer
-Farm | Farmers market
-Barn | Barn owl
+Farm | Farm animals
 Fox | Arctic fox
 Wolf | Werewolf
 Owl | Night owl
@@ -167,18 +163,18 @@ Ant | Anteater
 Fly | Butterfly
 Worm | Earthworm
 Snake | Snakes and ladders
-Shark | Loan shark
+Shark | Shark attack
 Whale | Killer whale
-Crab | Crab cakes
+Crab | Crab claw
 Mouse | Computer mouse
 Rat | Lab rat
 Bird | Early bird
-Chick | Chickpea
-Goat | Scapegoat
+Nugget | Chicken nuggets
+Goat | Mountain goat
 Sheep | Black sheep
 Lion | Sea lion
-Monkey | Monkey wrench
-Zoo | Petting zoo
+Monkey | Monkey bars
+Zoo | Zookeeper
 Dragon | Dragonfly
 Dino | Jurassic Park
 Mammoth | Woolly mammoth
@@ -187,10 +183,10 @@ Spear | Spearmint
 Hunt | Scavenger hunt
 Smoke | Smoke alarm
 Ash | Ashtray
-Coal | Lump of coal
-Hot | Hot tub
-Cold | Cold feet
-Wet | Wet blanket
+Coal | Charcoal
+Hot | Hot chocolate
+Cold | Cold shower
+Wet | Wet market
 Dry | Dry cleaning
 Big | Big Bang
 Small | Small talk
@@ -199,7 +195,7 @@ Slow | Slow motion
 Old | Old school
 New | New Year's Eve
 Up | Upside down
-Down | Downtown
+Down | Download
 Left | Left-handed
 Right | Copyright
 High | High five
@@ -209,7 +205,7 @@ Blue | Blue whale
 Green | Greenhouse
 Pink | Pink Panther
 Black | Black hole
-White | White lie
+White | Whiteboard
 Gray | Gray hair
 Day | Daydream
 Night | Nightmare
@@ -224,21 +220,21 @@ Gift | Gift wrap
 Party | Pajama party
 Cake | Wedding cake
 Smile | Smiley face
-Kiss | Kiss cam
+Kiss | Flying kiss
 Hug | Bear hug
 Joke | Inside joke
-Laugh | Laugh track
+Laugh | Laughing gas
 Cry | Crybaby
 Mad | Mad scientist
-Wish | Wishbone
+Wish | Birthday wish
 Luck | Lucky charm
 Lock | Padlock
 Jail | Jailbreak
-Cop | Cops and robbers
+Cop | Police car
 Thief | Car thief
-Spy | Spyglass
+Spy | Secret agent
 Code | Zip code
-Bomb | Bath bomb
+Bomb | Time bomb
 Gun | Water gun
 Tank | Fish tank
 Ship | Pirate ship
@@ -246,41 +242,40 @@ Space | Spaceship
 Rocket | Rocket science
 Robot | Robot vacuum
 Ray | Stingray
-Laser | Laser tag
+Laser | Laser pointer
 Screen | Screenshot
 Web | Spider web
 Net | Hairnet
-Mail | Chain mail
+Mail | Mailbox
 Post | Post office
 Bank | River bank
 Cash | Cash register
 Price | Price tag
 Shop | Shoplifting
-Store | Grocery store
+Store | Convenience store
 Mall | Shopping mall
 School | School of fish
 Class | Class clown
 Test | Taste test
-Math | Mathlete
+Math | Quiz bee
 Art | Art museum
 Film | Horror film
 Show | Talk show
 Fame | Hall of Fame
-Fan | Ceiling fan
+Fan | Electric fan
 Pop | Pop quiz
-Jazz | Jazz hands
+Guitar | Guitar solo
 Band | Rubber band
 Mic | Mic drop
 Stage | Stage fright
-Clown | Clown car
+Clown | Clownfish
 Magic | Magic carpet
-Trick | Hat trick
+Trick | Card trick
 Wand | Magic wand
 Mask | Face mask
-Cape | Cape Cod
 Hero | Superhero
 Boss | Boss fight
-Team | Tag team
+Team | Team building
 Goal | Goalkeeper
 Golf | Mini golf
 Ski | Jet ski
@@ -291,9 +286,195 @@ Jump | Jump rope
 Kick | Kickboxing
 Punch | Fruit punch
 Hit | Hit-and-run
-Race | Rat race
+Race | Race car
 Win | Win-win
 Lose | Sore loser
+Mango | Mango shake
+Banana | Banana split
+Palm | Palm tree
+Pineapple | Pineapple juice
+Garlic | Garlic rice
+Chicken | Fried chicken
+Pork | Pork chop
+Beef | Corned beef
+Shrimp | Tempura
+Squid | Squid Game
+Noodles | Instant noodles
+Coffee | Coffee break
+Juice | Orange juice
+Sauce | Soy sauce
+Pickle | Pickle jar
+Chili | Hot sauce
+Sugar | Sugar rush
+Candy | Cotton candy
+Grill | Grilled cheese
+Oven | Oven mitts
+Stove | Gas stove
+Fridge | Fridge magnet
+Spam | Spam email
+Burger | Cheeseburger
+Fries | Ketchup
+Pizza | Pizza delivery
+Spaghetti | Meatballs
+Pot | Potluck
+Kitchen | Cooking show
+Typhoon | Eye of the storm
+Flood | Flash flood
+Umbrella | Folding umbrella
+Volcano | Volcano eruption
+Island | Island hopping
+Beach | Beach resort
+Mountain | Mountain climbing
+River | River rafting
+Lightning | Lightning bolt
+Planet | Planet Earth
+Mosquito | Bug spray
+Lizard | Chameleon
+Roach | Flying cockroach
+Rooster | Wake-up call
+Puppy | Puppy love
+Turtle | Ninja Turtles
+Buffalo | Buffalo wings
+Jelly | Jellyfish
+Tricycle | Training wheels
+Taxi | Taxi meter
+Ferry | Ferry terminal
+Traffic | Traffic light
+Gas | Gas station
+Fare | Bus fare
+Airport | Lost luggage
+Gate | Boarding gate
+Wallet | E-wallet
+Load | Loading screen
+Text | Group chat
+Wifi | Wifi password
+Battery | Power bank
+Laptop | Online class
+Selfie | Selfie stick
+Mirror | Mirror selfie
+TV | Game show
+Radio | Radio DJ
+Karaoke | Duet
+Movie | Movie marathon
+Ticket | Concert ticket
+Concert | Front row
+Basketball | Three-point shot
+Court | Food court
+Boxing | Boxing gloves
+Chess | Checkmate
+Billiards | Cue stick
+Volleyball | Beach volleyball
+Gym | Gym membership
+Church | Choir
+Candle | Birthday candle
+Christmas | Christmas party
+Exchange | Secret Santa
+Firework | Fireworks show
+Prom | Prom night
+Wedding | Wedding ring
+Baby | Baby shower
+Twin | Identical twins
+Cousin | Second cousin
+Mom | Mother's Day
+Dad | Dad joke
+Uniform | School uniform
+Recess | Lunch break
+Teacher | Teacher's pet
+Exam | Final exam
+Grade | Report card
+Project | Group project
+Field | Field trip
+Graduation | Graduation march
+Office | Work from home
+Shift | Night shift
+Salary | Payday
+Meeting | Video call
+Sale | Midnight sale
+Grocery | Grocery list
+Market | Night market
+Hospital | Emergency room
+Doctor | Check-up
+Medicine | Cough syrup
+Dentist | Braces
+Slipper | Flip-flops
+Shirt | Polo shirt
+Jeans | Ripped jeans
+Towel | Face towel
+Pillow | Pillow fight
+Blanket | Bed sheets
+Bucket | Bucket list
+Broom | Broomstick
+Trash | Trash talk
+Plant | Plant mom
+Garden | Rooftop garden
+Window | Window shopping
+Basket | Gift basket
+Zombie | Zombie apocalypse
+Vampire | Vampire bat
+Prince | Prince Charming
+Pirate | Treasure chest
+Angel | Guardian angel
+Alien | Alien invasion
+Sweet | Sweet tooth
+Watch | Wristwatch
+Glasses | Sunglasses
+Belt | Seatbelt
+Cap | Baseball cap
+Finger | Fingerprint
+Lip | Lipstick
+Nail | Nail polish
+Belly | Belly button
+Shoulder | Shoulder bag
+Water | Waterfall
+Bottle | Bottle cap
+Bubble | Bubble gum
+Chocolate | Dark chocolate
+Cookie | Fortune cookie
+Donut | Glazed donut
+Bacon | Bacon and eggs
+Ham | Hamburger
+Lemon | Lemonade
+Orange | Orange peel
+Grape | Grapefruit
+Melon | Watermelon
+Straw | Strawberry
+Toast | French toast
+Pepper | Bell pepper
+Tomato | Tomato soup
+Potato | Mashed potato
+Cereal | Breakfast
+Dinner | Dinner date
+Lunch | Packed lunch
+Picnic | Picnic blanket
+Camp | Campfire
+Hike | Hiking boots
+Hotel | Five-star hotel
+Elevator | Elevator button
+Park | Theme park
+Ride | Roller coaster
+Wheel | Ferris wheel
+Balloon | Hot air balloon
+Puzzle | Jigsaw puzzle
+Video | Video game
+Camera | Security camera
+Photo | Photo booth
+Music | Music video
+Piano | Piano lessons
+Color | Coloring book
+Pencil | Pencil case
+Love | Love letter
+Name | Nickname
+Number | Phone number
+Word | Password
+Truck | Fire truck
+Jacket | Life jacket
+Dress | Wedding dress
+Suit | Spacesuit
+Tie | Bow tie
+Tiger | Tiger shark
+Panda | Kung Fu Panda
+Spider | Spider-Man
+Fight | Food fight
 `
 
 export const CARDS: Card[] = RAW.trim()
