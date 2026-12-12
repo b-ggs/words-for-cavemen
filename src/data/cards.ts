@@ -54,7 +54,6 @@ Queen | Drama queen
 Ghost | Ghost story
 Witch | Witch hat
 Ring | Onion ring
-Crown | Beauty pageant
 Sword | Swordfish
 Shield | Windshield
 Gold | Gold medal
@@ -93,7 +92,6 @@ Light | Lighthouse
 Wall | Great Wall of China
 Roof | Roof deck
 Floor | Dance floor
-Stairs | Spiral staircase
 Hand | Handshake
 Foot | Football
 Arm | Armchair
@@ -122,7 +120,6 @@ Map | Treasure map
 Flag | Flagpole
 Bell | Jingle bells
 Drum | Drumstick
-Horn | Unicorn
 Song | Love song
 Dance | Breakdance
 Game | Board game
@@ -141,7 +138,6 @@ Rock | Rock and roll
 Stone | Kidney stone
 Cave | Caveman
 Hill | Ant hill
-Lake | Fishing rod
 Sea | Seasick
 Wind | Windmill
 Storm | Brainstorm
@@ -176,7 +172,6 @@ Lion | Sea lion
 Monkey | Monkey bars
 Zoo | Zookeeper
 Dragon | Dragonfly
-Dino | Jurassic Park
 Mammoth | Woolly mammoth
 Club | Book club
 Spear | Spearmint
@@ -230,9 +225,7 @@ Wish | Birthday wish
 Luck | Lucky charm
 Lock | Padlock
 Jail | Jailbreak
-Cop | Police car
 Thief | Car thief
-Spy | Secret agent
 Code | Zip code
 Bomb | Time bomb
 Gun | Water gun
@@ -257,7 +250,6 @@ Mall | Shopping mall
 School | School of fish
 Class | Class clown
 Test | Taste test
-Math | Quiz bee
 Art | Art museum
 Film | Horror film
 Show | Talk show
@@ -297,14 +289,12 @@ Garlic | Garlic rice
 Chicken | Fried chicken
 Pork | Pork chop
 Beef | Corned beef
-Shrimp | Tempura
 Squid | Squid Game
 Noodles | Instant noodles
 Coffee | Coffee break
 Juice | Orange juice
 Sauce | Soy sauce
 Pickle | Pickle jar
-Chili | Hot sauce
 Sugar | Sugar rush
 Candy | Cotton candy
 Grill | Grilled cheese
@@ -313,12 +303,8 @@ Stove | Gas stove
 Fridge | Fridge magnet
 Spam | Spam email
 Burger | Cheeseburger
-Fries | Ketchup
 Pizza | Pizza delivery
-Spaghetti | Meatballs
 Pot | Potluck
-Kitchen | Cooking show
-Typhoon | Eye of the storm
 Flood | Flash flood
 Umbrella | Folding umbrella
 Volcano | Volcano eruption
@@ -328,80 +314,52 @@ Mountain | Mountain climbing
 River | River rafting
 Lightning | Lightning bolt
 Planet | Planet Earth
-Mosquito | Bug spray
-Lizard | Chameleon
 Roach | Flying cockroach
-Rooster | Wake-up call
 Puppy | Puppy love
 Turtle | Ninja Turtles
 Buffalo | Buffalo wings
 Jelly | Jellyfish
-Tricycle | Training wheels
 Taxi | Taxi meter
 Ferry | Ferry terminal
 Traffic | Traffic light
 Gas | Gas station
 Fare | Bus fare
-Airport | Lost luggage
 Gate | Boarding gate
 Wallet | E-wallet
 Load | Loading screen
-Text | Group chat
 Wifi | Wifi password
-Battery | Power bank
-Laptop | Online class
 Selfie | Selfie stick
 Mirror | Mirror selfie
-TV | Game show
 Radio | Radio DJ
-Karaoke | Duet
 Movie | Movie marathon
 Ticket | Concert ticket
-Concert | Front row
-Basketball | Three-point shot
 Court | Food court
 Boxing | Boxing gloves
-Chess | Checkmate
-Billiards | Cue stick
 Volleyball | Beach volleyball
 Gym | Gym membership
-Church | Choir
 Candle | Birthday candle
 Christmas | Christmas party
-Exchange | Secret Santa
 Firework | Fireworks show
 Prom | Prom night
 Wedding | Wedding ring
 Baby | Baby shower
 Twin | Identical twins
 Cousin | Second cousin
-Mom | Mother's Day
 Dad | Dad joke
 Uniform | School uniform
-Recess | Lunch break
 Teacher | Teacher's pet
 Exam | Final exam
-Grade | Report card
 Project | Group project
 Field | Field trip
 Graduation | Graduation march
-Office | Work from home
 Shift | Night shift
-Salary | Payday
-Meeting | Video call
 Sale | Midnight sale
 Grocery | Grocery list
 Market | Night market
-Hospital | Emergency room
-Doctor | Check-up
-Medicine | Cough syrup
-Dentist | Braces
-Slipper | Flip-flops
 Shirt | Polo shirt
 Jeans | Ripped jeans
 Towel | Face towel
 Pillow | Pillow fight
-Blanket | Bed sheets
 Bucket | Bucket list
 Broom | Broomstick
 Trash | Trash talk
@@ -412,7 +370,6 @@ Basket | Gift basket
 Zombie | Zombie apocalypse
 Vampire | Vampire bat
 Prince | Prince Charming
-Pirate | Treasure chest
 Angel | Guardian angel
 Alien | Alien invasion
 Sweet | Sweet tooth
@@ -442,16 +399,13 @@ Toast | French toast
 Pepper | Bell pepper
 Tomato | Tomato soup
 Potato | Mashed potato
-Cereal | Breakfast
 Dinner | Dinner date
 Lunch | Packed lunch
 Picnic | Picnic blanket
 Camp | Campfire
-Hike | Hiking boots
 Hotel | Five-star hotel
 Elevator | Elevator button
 Park | Theme park
-Ride | Roller coaster
 Wheel | Ferris wheel
 Balloon | Hot air balloon
 Puzzle | Jigsaw puzzle
